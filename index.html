@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Угадай число</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="game">
+    <h1>🎯 Угадай число</h1>
+
+    <p>Я загадал число от 1 до 10.</p>
+
+    <input type="number" id="guess" placeholder="Введи число">
+    <br><br>
+
+    <button onclick="checkGuess()">Проверить</button>
+
+    <p id="attempts"> Попыток: 5</p>
+
+    <p id="message"></p>
+
+    <button id="restartBtn"
+            onclick="restartGame()"
+            style="display:none;">
+        🔄 Играть снова
+    </button>
+</div>
+
+<audio id="winSound" src="win.mp3.mp3"></audio>
+<audio id="loseSound" src="lose.mp3.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
